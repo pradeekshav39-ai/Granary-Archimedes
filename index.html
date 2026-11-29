@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Granary Archimedes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+
+        <div id="startScreen" class="start-screen">
+            <div class="start-content">
+                <div class="start-icon">🌾💧</div>
+                <h1>GRANARY ARCHIMEDES</h1>
+                <p class="start-subtitle">The Water Flow Challenge</p>
+
+                <div class="start-description">
+                    <p>Welcome to Granary Archimedes!</p>
+                    <p>Guide the water through the bumpers and safely reach the cistern.</p>
+                    <p>Complete all 3 levels and become a water-flow master!</p>
+                </div>
+
+                <div class="game-rules">
+                    <p>🎮 Rotate the chute to adjust its direction.</p>
+                    <p>💧 Release the water to begin.</p>
+                    <p>⏱️ Complete each level within 30 seconds.</p>
+                    <p>🏆 Try to beat your highest score!</p>
+                </div>
+
+                <button id="playButton" onclick="startGame()">
+                    PLAY GAME ▶
+                </button>
+            </div>
+        </div>
+
+        <div id="gameContent" class="game-content">
+
+            <h1>🌾 GRANARY ARCHIMEDES</h1>
+
+            <p class="instructions">
+                Guide the water through the bumpers and into the cistern!
+            </p>
+
+            <div class="game-info">
+                <div>LEVEL: <span id="level">1</span></div>
+                <div>SCORE: <span id="score">0</span></div>
+                <div>HIGH SCORE: <span id="highScore">0</span></div>
+                <div>LIVES: <span id="lives">3</span></div>
+                <div>TIME: <span id="timer">30</span>s</div>
+            </div>
+
+            <canvas id="gameCanvas" width="900" height="550"></canvas>
+
+            <div id="levelComplete" class="level-complete">
+                <h2 id="completionTitle">🎉 LEVEL COMPLETE!</h2>
+                <p id="completionMessage">
+                    Great job! You guided the water into the cistern.
+                </p>
+                <button id="nextLevelButton" onclick="nextLevel()">
+                    NEXT LEVEL ➜
+                </button>
+            </div>
+
+            <div class="controls">
+                <button onclick="rotateLeft()">↶ Rotate Left</button>
+                <button onclick="releaseWater()">💧 Release Water</button>
+                <button onclick="togglePause()" id="pauseButton">⏸ Pause</button>
+                <button onclick="resetGame()">↻ Reset</button>
+                <button onclick="rotateRight()">Rotate Right ↷</button>
+            </div>
+
+            <div class="extra-controls">
+                <button onclick="toggleSound()" id="soundButton">
+                    🔊 Sound ON
+                </button>
+
+                <button onclick="toggleMusic()" id="musicButton">
+                    🎵 Music ON
+                </button>
+
+                <button class="home-button" onclick="goHome()">
+                    🏠 Home
+                </button>
+            </div>
+
+            <p id="message">
+                Arrange the chute and release the water!
+            </p>
+
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+
+</body>
+</html>
