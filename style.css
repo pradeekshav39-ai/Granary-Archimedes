@@ -403,3 +403,21 @@ canvas {
     }
 }
 
+/* COMMIT 9 - GAME INFO PANEL */
+
+.game-info div {
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.08);
+    transition: background 0.3s ease;
+}
+
+.game-info div:hover {
+    background: rgba(255, 255, 255, 0.18);
+}
+
+.game-info span {
+    font-size: 19px;
+    color: #fcd34d;
+    font-weight: 800;
+}
+
