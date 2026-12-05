@@ -1340,3 +1340,41 @@ function nextLevel() {
 document.getElementById("highScore").textContent = getHighScore();
 
 gameLoop();
+
+
+/* COMMIT 4 - KEYBOARD CONTROLS */
+
+document.addEventListener("keydown", function(event) {
+
+    if (event.target.tagName === "INPUT") return;
+
+    const key = event.key.toLowerCase();
+
+    if (["arrowleft", "arrowright", " "].includes(key)) {
+        event.preventDefault();
+    }
+
+    if (!gameStarted) return;
+
+    if (key === "arrowleft") {
+        rotateLeft();
+    }
+
+    else if (key === "arrowright") {
+        rotateRight();
+    }
+
+    else if (key === " ") {
+        releaseWater();
+    }
+
+    else if (key === "p") {
+        togglePause();
+    }
+
+    else if (key === "r") {
+        resetGame();
+    }
+
+});
+
