@@ -446,7 +446,7 @@ function goHome() {
     document.getElementById("level").textContent = level;
     document.getElementById("score").textContent = score;
     document.getElementById("lives").textContent = lives;
-    document.getElementById("timer").textContent = timeLeft;
+    document.getElementById("timer").classList.toggle(     "timer-warning",     timeLeft <= 10 );
     document.getElementById("highScore").textContent = getHighScore();
 
     document.getElementById("pauseButton").textContent = "⏸ Pause";
@@ -1232,7 +1232,7 @@ function startTimer(reset = true) {
         timeLeft = 30;
     }
 
-    document.getElementById("timer").textContent = timeLeft;
+    document.getElementById("timer").classList.toggle(     "timer-warning",     timeLeft <= 10 );
 
     timerInterval = setInterval(function () {
 
@@ -1243,7 +1243,7 @@ function startTimer(reset = true) {
 
         timeLeft--;
 
-        document.getElementById("timer").textContent = timeLeft;
+        document.getElementById("timer").classList.toggle(     "timer-warning",     timeLeft <= 10 );
 
         if (timeLeft <= 0) {
 
