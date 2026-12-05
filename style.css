@@ -302,3 +302,52 @@ button:disabled {
         height: auto;
     }
 }
+
+/* COMMIT 2 - UI POLISH */
+
+/* Smooth page scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Improve game container appearance */
+.game-container {
+    transition: box-shadow 0.3s ease,
+                transform 0.3s ease;
+}
+
+.game-container:hover {
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
+}
+
+/* Better button interaction */
+button {
+    transition: all 0.25s ease;
+}
+
+button:hover:not(:disabled) {
+    filter: brightness(1.12);
+}
+
+/* Improve canvas appearance */
+canvas {
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+/* Better text selection */
+::selection {
+    background: #f59e0b;
+    color: #ffffff;
+}
+
+/* Accessibility: reduce motion */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
