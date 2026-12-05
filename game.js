@@ -1432,3 +1432,19 @@ document.getElementById("musicButton").addEventListener("click", function() {
     } catch (error) {}
 });
 
+/* COMMIT 19 - GAME CLEANUP */
+
+window.addEventListener("pagehide", function() {
+
+    clearInterval(timerInterval);
+    clearInterval(musicInterval);
+
+    timerInterval = null;
+    musicInterval = null;
+
+    confettiParticles = [];
+    waterParticles = [];
+
+});
+
+
