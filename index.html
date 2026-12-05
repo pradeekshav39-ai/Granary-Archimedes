@@ -11,11 +11,17 @@
 
     <div class="game-container">
 
+        <!-- START SCREEN -->
         <div id="startScreen" class="start-screen">
             <div class="start-content">
+
                 <div class="start-icon">🌾💧</div>
+
                 <h1>GRANARY ARCHIMEDES</h1>
-                <p class="start-subtitle">The Water Flow Challenge</p>
+
+                <p class="start-subtitle">
+                    The Water Flow Challenge
+                </p>
 
                 <div class="start-description">
                     <p>Welcome to Granary Archimedes!</p>
@@ -33,9 +39,11 @@
                 <button id="playButton" onclick="startGame()">
                     PLAY GAME ▶
                 </button>
+
             </div>
         </div>
 
+        <!-- GAME CONTENT -->
         <div id="gameContent" class="game-content">
 
             <h1>🌾 GRANARY ARCHIMEDES</h1>
@@ -44,56 +52,115 @@
                 Guide the water through the bumpers and into the cistern!
             </p>
 
+            <!-- GAME INFORMATION -->
             <div class="game-info">
+
                 <div>LEVEL: <span id="level">1</span></div>
+
                 <div>SCORE: <span id="score">0</span></div>
+
                 <div>HIGH SCORE: <span id="highScore">0</span></div>
+
                 <div>LIVES: <span id="lives">3</span></div>
+
                 <div>TIME: <span id="timer">30</span>s</div>
+
             </div>
 
-></canvas>
-            
+            <!-- GAME CANVAS -->
+            <canvas
+                id="gameCanvas"
+                width="900"
+                height="550"
+                tabindex="0"
+                role="img"
+                aria-label="Interactive water flow puzzle game"
+            ></canvas>
 
+            <!-- LEVEL COMPLETION -->
             <div id="levelComplete" class="level-complete">
-                <h2 id="completionTitle">🎉 LEVEL COMPLETE!</h2>
+
+                <h2 id="completionTitle">
+                    🎉 LEVEL COMPLETE!
+                </h2>
+
                 <p id="completionMessage">
                     Great job! You guided the water into the cistern.
                 </p>
-                <button id="nextLevelButton" onclick="nextLevel()">
+
+                <button
+                    id="nextLevelButton"
+                    onclick="nextLevel()"
+                >
                     NEXT LEVEL ➜
                 </button>
+
             </div>
 
+            <!-- MAIN CONTROLS -->
             <div class="controls">
-                <button onclick="rotateLeft()">↶ Rotate Left</button>
-                <button onclick="releaseWater()">💧 Release Water</button>
-                <button onclick="togglePause()" id="pauseButton">⏸ Pause</button>
-                <button onclick="resetGame()">↻ Reset</button>
-                <button onclick="rotateRight()">Rotate Right ↷</button>
+
+                <button onclick="rotateLeft()">
+                    ↶ Rotate Left
+                </button>
+
+                <button onclick="releaseWater()">
+                    💧 Release Water
+                </button>
+
+                <button
+                    onclick="togglePause()"
+                    id="pauseButton"
+                >
+                    ⏸ Pause
+                </button>
+
+                <button onclick="resetGame()">
+                    ↻ Reset
+                </button>
+
+                <button onclick="rotateRight()">
+                    Rotate Right ↷
+                </button>
+
             </div>
 
+            <!-- EXTRA CONTROLS -->
             <div class="extra-controls">
-                <button onclick="toggleSound()" id="soundButton">
+
+                <button
+                    onclick="toggleSound()"
+                    id="soundButton"
+                >
                     🔊 Sound ON
                 </button>
 
-                <button onclick="toggleMusic()" id="musicButton">
+                <button
+                    onclick="toggleMusic()"
+                    id="musicButton"
+                >
                     🎵 Music ON
                 </button>
 
-                <button class="home-button" onclick="goHome()">
+                <button
+                    class="home-button"
+                    onclick="goHome()"
+                >
                     🏠 Home
                 </button>
+
             </div>
 
+            <!-- GAME MESSAGE -->
             <p id="message">
                 Arrange the chute and release the water!
             </p>
 
         </div>
+
     </div>
 
+    <!-- JAVASCRIPT -->
     <script src="game.js"></script>
 
 </body>
