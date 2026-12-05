@@ -474,3 +474,18 @@ button:disabled {
     border: 2px solid rgba(255, 255, 255, 0.2);
 }
 
+/* COMMIT 13 - PAUSE BUTTON DESIGN */
+
+#pauseButton {
+    background: linear-gradient(135deg, #475569, #64748b);
+    min-width: 120px;
+}
+
+#pauseButton:hover:not(:disabled) {
+    background: linear-gradient(135deg, #334155, #475569);
+}
+
+#pauseButton:focus-visible {
+    outline: 3px solid #fbbf24;
+}
+
