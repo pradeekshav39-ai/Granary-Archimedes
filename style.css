@@ -545,3 +545,22 @@ canvas:focus-visible {
     box-shadow: 0 6px 15px rgba(120, 53, 15, 0.25);
 }
 
+/* COMMIT 17 - TOUCH SCREEN IMPROVEMENTS */
+
+button {
+    touch-action: manipulation;
+    -webkit-user-select: none;
+    user-select: none;
+}
+
+@media (hover: none) {
+    button:hover:not(:disabled) {
+        transform: none;
+        box-shadow: none;
+    }
+
+    button:active:not(:disabled) {
+        transform: scale(0.95);
+    }
+}
+
