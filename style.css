@@ -382,3 +382,24 @@ canvas {
 
 }
 
+/* COMMIT 8 - TIMER WARNING */
+
+#timer {
+    display: inline-block;
+    transition: color 0.3s ease;
+}
+
+#timer.timer-warning {
+    color: #ef4444;
+    animation: timerPulse 0.7s infinite alternate;
+}
+
+@keyframes timerPulse {
+    from {
+        transform: scale(1);
+    }
+    to {
+        transform: scale(1.2);
+    }
+}
+
