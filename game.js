@@ -1394,3 +1394,41 @@ document.addEventListener("visibilitychange", function() {
     }
 
 });
+
+/* COMMIT 12 - SAVE SOUND PREFERENCES */
+
+try {
+
+    const savedSound = localStorage.getItem("granarySound");
+    const savedMusic = localStorage.getItem("granaryMusic");
+
+    if (savedSound !== null) {
+        soundEnabled = savedSound === "true";
+    }
+
+    if (savedMusic !== null) {
+        musicEnabled = savedMusic === "true";
+    }
+
+    document.getElementById("soundButton").textContent =
+        soundEnabled ? "🔊 Sound ON" : "🔇 Sound OFF";
+
+    document.getElementById("musicButton").textContent =
+        musicEnabled ? "🎵 Music ON" : "🔇 Music OFF";
+
+} catch (error) {
+    console.log("Sound preferences unavailable.");
+}
+
+document.getElementById("soundButton").addEventListener("click", function() {
+    try {
+        localStorage.setItem("granarySound", soundEnabled);
+    } catch (error) {}
+});
+
+document.getElementById("musicButton").addEventListener("click", function() {
+    try {
+        localStorage.setItem("granaryMusic", musicEnabled);
+    } catch (error) {}
+});
+
