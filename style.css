@@ -453,3 +453,24 @@ canvas {
     }
 }
 
+/* COMMIT 11 - BUTTON INTERACTIONS */
+
+button {
+    position: relative;
+    overflow: hidden;
+    user-select: none;
+    -webkit-tap-highlight-color: transparent;
+}
+
+button:active:not(:disabled) {
+    transform: scale(0.94);
+}
+
+button:disabled {
+    filter: grayscale(0.5);
+}
+
+.home-button {
+    border: 2px solid rgba(255, 255, 255, 0.2);
+}
+
