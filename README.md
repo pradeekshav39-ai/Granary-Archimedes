@@ -1,58 +1,59 @@
 
 # 🌊 Granary Archimedes
 
-### An Interactive Water Flow Puzzle Game
+## The Water Flow Challenge
 
-Granary Archimedes is an interactive browser-based puzzle game inspired by the principles of fluid mechanics and water displacement.
+Granary Archimedes is an interactive browser-based water flow puzzle game.
 
-## 🎮 Features
+### Features
 
-- Interactive water flow gameplay
-- Multiple challenging levels
-- Score and high-score tracking
-- Countdown timer
-- Lives system
-- Pause and resume functionality
+- Three game levels
+- Interactive water flow simulation
+- Rotating chute mechanics
+- Score and high-score system
+- Countdown timer and lives
+- Keyboard controls
 - Sound effects and background music
-- Responsive game interface
+- Pause and resume functionality
+- Water particle effects
+- Confetti celebrations
+- Responsive interface
 
-## 🛠️ Technologies Used
+### Technologies
 
 - HTML5
 - CSS3
 - JavaScript
-- HTML Canvas
+- Canvas API
 
-## 🚀 How to Play
+### Controls
 
-1. Open the game in your browser.
-2. Select a game level.
-3. Use the available controls to interact with the game.
-4. Complete the challenges and earn points.
-5. Try to achieve your highest score!
+| Key | Action |
+|---|---|
+| Left Arrow | Rotate Left |
+| Right Arrow | Rotate Right |
+| Space | Release Water |
+| P | Pause / Resume |
+| R | Reset |
 
-## 💻 Run Locally
+### Installation
 
-1. Download or clone this repository.
-2. Open the project folder.
-3. Open `index.html` in your browser.
+1. Clone or download the repository.
+2. Open the project directory.
+3. Launch index.html in a modern browser.
 
-## 🌐 Live Demo
+### Project Files
 
-Coming soon!
+- index.html – Game structure
+- style.css – Game styling
+- game.js – Gameplay and mechanics
+- README.md – Project documentation
 
-## 📂 Project Structure
+### Project Goal
 
-    Granary-Archimedes/
-    ├── index.html
-    ├── style.css
-    ├── game.js
-    └── README.md
+Guide the water through the obstacles and safely reach the cistern.
 
-## 👩‍💻 Developer
+Complete all three levels and achieve the highest score!
 
-Developed as an interactive web-based game project.
-
-## 📜 License
-
-This project is intended for educational and learning purposes.
+---
+Developed as an interactive educational web game.
