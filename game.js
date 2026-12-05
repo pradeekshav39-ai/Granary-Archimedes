@@ -1378,34 +1378,19 @@ document.addEventListener("keydown", function(event) {
 
 });
 
-/* COMMIT 6 - MOBILE LAYOUT */
 
-@media (max-width: 600px) {
+/* COMMIT 7 - AUTOMATIC TAB PAUSE */
 
-    .controls,
-    .extra-controls {
-        display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 10px;
+document.addEventListener("visibilitychange", function() {
+
+    if (
+        document.hidden &&
+        gameStarted &&
+        !isPaused &&
+        !gameWon &&
+        !gameOver
+    ) {
+        togglePause();
     }
 
-    .controls button,
-    .extra-controls button {
-        width: 100%;
-        min-height: 44px;
-        padding: 10px 6px;
-        font-size: 13px;
-    }
-
-    .game-container {
-        width: 100%;
-        padding: 12px;
-    }
-
-    canvas {
-        width: 100%;
-        height: auto;
-    }
-
-}
-
+});
